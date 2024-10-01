@@ -1,1 +1,23 @@
--~-
+Item 1-A Company Name:
+	AntiBipping / NoBipping / iBippNot / SafeWheels etc… 
+
+Item 1-B Long-Term Vision Statement
+
+1- Goals: what are the goals?
+•	Protect or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins.
+•	Ensure real-time (always -on) vehicle safety and security tools to prevent/reduce/deter car theft.
+•	Address the growing frustration with car thefts and break-ins and its side-effects which often result in trauma for victims and their surrounding communities. 
+•	Combat the rising insurance rates due to theft.
+•	Deter non-confrontational crimes associated with vehicle theft and reduce the domino effect of subsequent crimes / illegal activities, which maybe further facilitated using victim vehicles.
+•	Bring back the sense of safety and security to our residential areas and protect home values from dropping due to the potential of being labeled/viewed as a hot zone for car theft/ break-ins.
+•	Bring back the sense of safety, security and economic thrive to our commercial areas and protect tourists and everyday shoppers from unwarranted distress and unwelcome and unexpected suffering. 
+•	Acknowledge the broader societal issue of crime linked to vehicle theft, which often leads to other illegal activities.
+
+2- Idea Origination: where did your idea come from ( a class, a job, a need)?
+•	The idea of iBipNot originated from the pressing personal and societal need to fight against the phenomenon known as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. 
+•       Our team’s interest in cars and concern for the community in which we live in, drives us even further to curb down on the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values, and reduced tourism and tax revenue.
+
+3- Purpose/Values/Mission: what is the purpose, values, and mission?
+
+4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
+
