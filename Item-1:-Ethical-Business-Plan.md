@@ -67,3 +67,14 @@ Company Ethics and Cultural Policy:
 2- How can we gain trust and maintain customer base loyalty as a startup company (privacy, honesty, reputation, social media marketing, etc..)
 
 3- How can we enhance our product and make the anti theft system available for other markets and industries? (continuous product support, updates, back-up plans, subscription model , etc..)
+
+
+OKRS: 
+
+1- Create a car theft prevention system in the form of a mobile app and a vehicle onboard application that is designed to protect vehicles from unauthorized access
+
+2- 
+
+
+3- 
+
