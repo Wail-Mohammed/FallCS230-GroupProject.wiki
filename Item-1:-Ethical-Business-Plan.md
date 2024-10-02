@@ -60,3 +60,10 @@ To revolutionize the automotive security industry by innovating the next generat
 
 4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 
+1- What value(s) do(es) our company provide and how does it differentiate from other existing or new car alarm systems?** 
+
+Company Ethics and Cultural Policy:
+
+2- How can we gain trust and maintain customer base loyalty as a startup company (privacy, honesty, reputation, social media marketing, etc..)
+
+3- How can we enhance our product and make the anti theft system available for other markets and industries? (continuous product support, updates, back-up plans, subscription model , etc..)
