@@ -1,5 +1,26 @@
 Item 1-A Company Name:
-	AntiBipping / NoBipping / iBippNot / SafeWheels etc… 
+	AntiBipping / NoBipping / iBippNot / SafeWheels / BipLock/ BipGuard / BipWatch / **iLock** / 
+
+BipSecure Auto
+BipShield Security
+BipGuard Innovations
+BipSafe Protection
+BipTrack Systems
+BipDefense Vehicles
+BipAlert Technologies
+BipLock Solutions
+BipVigil Security
+BipWatch Auto Security
+SecureAuto Solutions
+TheftGuard Technologies
+CarShield Innovations
+LockItDown Services
+AutoSafe Systems
+Vigilant Vehicle Security
+StealthGuard Motors
+CarGuardian Services
+TheftBlock Solutions
+SecureRides Protection
 
 Item 1-B Long-Term Vision Statement
 
