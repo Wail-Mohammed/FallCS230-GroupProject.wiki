@@ -73,8 +73,8 @@ OKRS:
 
 1- Create a car theft prevention system in the form of a mobile app and a vehicle onboard application that is designed to protect vehicles from unauthorized access
 
-2- 
+2- Achieve Flawless Operation and great User-Friendly Experience with the Car Alarm System.
 
 
-3- 
+3- Boost market penetration and brand recognition while enhancing stakeholder involvement. 
 
