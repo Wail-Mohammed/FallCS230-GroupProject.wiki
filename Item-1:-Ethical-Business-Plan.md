@@ -40,5 +40,23 @@ Item 1-B Long-Term Vision Statement
 
 3- Purpose/Values/Mission: what is the purpose, values, and mission?
 
+Mission Statement: What do we do? Why do we exist?
+
+To redefine driving safety and security by combining dependable hardware and software solutions with unrelenting integrity.
+
+Values: 
+
+Our company values prioritize customer’s safety and privacy while reducing crime and making the community a better place one car alarm system at a time.
+
+Values: Privacy, Safety, Security, Innovation, Honesty, Reliability, Quality, Accountability, Forward-Thinking (factual). 
+
+Purpose : 
+
+Example 1 : Leading the way in automotive security by developing the next breakthrough in car alarms.
+
+Example 2: To revolutionize the automotive security industry by innovating the next generation of car alarms. 
+
+To revolutionize the automotive security industry by innovating the next generation of car alarms
+
 4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 
