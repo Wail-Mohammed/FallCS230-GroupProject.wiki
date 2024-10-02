@@ -35,7 +35,7 @@ Item 1-B Long-Term Vision Statement
 * Acknowledge the broader societal issue of crime linked to vehicle theft, which often leads to other illegal activities.
 
 2- Idea Origination: where did your idea come from ( a class, a job, a need)?
-* The idea of iBipNot originated from the pressing personal and societal need to fight against the phenomenon known as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. 
+* The idea of iBipNot originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. 
 * Our team’s interest in cars and concern for the community in which we live in, drives us even further to curb down on the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values, and reduced tourism and tax revenue.
 
 3- Purpose/Values/Mission: what is the purpose, values, and mission?
