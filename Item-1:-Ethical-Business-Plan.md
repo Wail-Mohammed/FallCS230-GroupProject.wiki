@@ -37,11 +37,11 @@ The idea of SafeStart originated from the pressing personal and societal need to
 
 Mission Statement: What do we do? Why do we exist?
 
-To redefine driving safety and security by combining dependable hardware and software solutions with unrelenting integrity.
+To redefine vehicle security by combining dependable hardware and software solutions with unrelenting integrity.
 
 Values: 
 
-Our company values prioritize customer’s safety and privacy while reducing crime and making the community a better place one car alarm system at a time.
+Our company values prioritize customer safety and privacy while reducing crime and making the community a better place one car alarm system at a time.
 
 Values: Privacy, Safety, Security, Innovation, Honesty, Reliability, Quality, Accountability, Forward-Thinking (factual). 
 
