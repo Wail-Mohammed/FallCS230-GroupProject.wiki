@@ -25,6 +25,7 @@ SecureRides Protection
 **Item 1-B Long-Term Vision Statement**
 
 1- **Goals: what are the goals?**
+
 At SafeStart we are set to prevent and/or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins. This is done through the implementation of real-time (always-on) vehicle safety and security. By addressing the ever-growing frustration with car thefts and break-ins and its side-effects which often result in trauma for victims and their surrounding communities we can make our communities a little bit safer. We are also set to combat the rising insurance rates due to theft while also deterring non-confrontational crimes associated with vehicle theft and reducing the domino effect that could result from subsequent crimes and/or illegal activities, which may be further facilitated using victims' vehicles.
 Additionally, by making the user's vehicle a little bit more secure and bringing the vehicle smart control system closer to the user's fingertips we are hoping to bring back the sense of safety and security to our residential areas and protect home values from dropping as well as bringing back the sense of safety, security and economic thrive to our commercial areas and protect visitors, tourists and everyday shoppers from unwarranted, unwelcome and unexpected suffering and distress. 
 
