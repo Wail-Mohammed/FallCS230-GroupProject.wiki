@@ -25,14 +25,9 @@ SecureRides Protection
 **Item 1-B Long-Term Vision Statement**
 
 1- **Goals: what are the goals?**
-* Protect or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins.
-* Ensure real-time (always -on) vehicle safety and security tools to prevent/reduce/deter car theft.
-* Address the growing frustration with car thefts and break-ins and its side-effects which often result in trauma for victims and their surrounding communities. 
-* Combat the rising insurance rates due to theft.
-* Deter non-confrontational crimes associated with vehicle theft and reduce the domino effect of subsequent crimes / illegal activities, which maybe further facilitated using victim vehicles.
-* Bring back the sense of safety and security to our residential areas and protect home values from dropping due to the potential of being labeled/viewed as a hot zone for car theft/ break-ins.
-* Bring back the sense of safety, security and economic thrive to our commercial areas and protect tourists and everyday shoppers from unwarranted distress and unwelcome and unexpected suffering. 
-* Acknowledge the broader societal issue of crime linked to vehicle theft, which often leads to other illegal activities.
+* At SafeStart we are set to prevent and/or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins. This is done through the implementation of real-time (always-on) vehicle safety and security. By addressing the ever-growing frustration with car thefts and break-ins and its side-effects which often result in trauma for victims and their surrounding communities we can make our communities a little bit safer. We are also set to combat the rising insurance rates due to theft while also deterring non-confrontational crimes associated with vehicle theft and reducing the domino effect that could result from subsequent crimes and/or illegal activities, which may be further facilitated using victims' vehicles.
+
+Additionally, by making the user's vehicle a little bit more secure and bringing the vehicle smart control system closer to the user's fingertips we are hoping to bring back the sense of safety and security to our residential areas and protect home values from dropping as well as bringing back the sense of safety, security and economic thrive to our commercial areas and protect visitors, tourists and everyday shoppers from unwarranted, unwelcome and unexpected suffering and distress. 
 
 **2- Idea Origination: where did your idea come from ( a class, a job, a need)?**
 * The idea of iBipNot originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. 
