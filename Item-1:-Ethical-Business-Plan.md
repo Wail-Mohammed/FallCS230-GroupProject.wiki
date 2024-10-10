@@ -1,38 +1,18 @@
 **Item 1-A Company Name:**
-	AntiBipping / NoBipping / iBippNot / SafeWheels / BipLock/ BipGuard / BipWatch / **iLock** / 
-
-BipSecure Auto
-BipShield Security
-BipGuard Innovations
-BipSafe Protection
-BipTrack Systems
-BipDefense Vehicles
-BipAlert Technologies
-BipLock Solutions
-BipVigil Security
-BipWatch Auto Security
-SecureAuto Solutions
-TheftGuard Technologies
-CarShield Innovations
-LockItDown Services
-AutoSafe Systems
-Vigilant Vehicle Security
-StealthGuard Motors
-CarGuardian Services
-TheftBlock Solutions
-SecureRides Protection
+	
+iLock Technologies
 
 **Item 1-B Long-Term Vision Statement**
 
 1- **Goals: what are the goals?**
 
-At SafeStart we are set to prevent and/or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins. By addressing the ever-growing frustration with car thefts and break-ins and their traumatic side effects on victims and their communities, we can make our communities a little bit safer. We are also set to combat the rising insurance rates due to theft while also deterring non-confrontational crimes associated with vehicle theft to help reduce the domino effect that could result from subsequent crimes and/or illegal activities often facilitated using victims' vehicles.
+At iLock Technologies we are set to prevent and/or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins. By addressing the ever-growing frustration with car thefts and break-ins and their traumatic side effects on victims and their communities, we can make our communities a little bit safer. We are also set to combat the rising insurance rates due to theft while also deterring non-confrontational crimes associated with vehicle theft to help reduce the domino effect that could result from subsequent crimes and/or illegal activities often facilitated using victims' vehicles.
 
 Additionally, by making the user's vehicle a little bit more secure and bringing the vehicle smart control system closer to the user's fingertips we are aiming to bring back the sense of safety and security to our residential areas and protect home values from dropping as well as bringing back the sense of safety, security and economic thrive to our commercial areas and protect visitors, tourists and everyday shoppers from unwarranted, unwelcome and unexpected suffering and distress. 
 
 **2- Idea Origination: where did your idea come from ( a class, a job, a need)?**
 
-The idea of SafeStart originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. Our team’s interest in cars and concern for the community in which we live drives us even further to curb the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values and reduced tourism and tax revenue.
+The idea of iLock originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. Our team’s interest in cars and concern for the community in which we live drives us even further to curb the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values and reduced tourism and tax revenue.
 
 **3- Purpose/Values/Mission: what is the purpose, values, and mission?**
 
