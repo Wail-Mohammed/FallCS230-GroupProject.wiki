@@ -1,4 +1,4 @@
-Item 1-A Company Name:
+**Item 1-A Company Name:**
 	AntiBipping / NoBipping / iBippNot / SafeWheels / BipLock/ BipGuard / BipWatch / **iLock** / 
 
 BipSecure Auto
@@ -22,9 +22,9 @@ CarGuardian Services
 TheftBlock Solutions
 SecureRides Protection
 
-Item 1-B Long-Term Vision Statement
+**Item 1-B Long-Term Vision Statement**
 
-1- Goals: what are the goals?
+1- **Goals: what are the goals?**
 * Protect or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins.
 * Ensure real-time (always -on) vehicle safety and security tools to prevent/reduce/deter car theft.
 * Address the growing frustration with car thefts and break-ins and its side-effects which often result in trauma for victims and their surrounding communities. 
@@ -34,11 +34,11 @@ Item 1-B Long-Term Vision Statement
 * Bring back the sense of safety, security and economic thrive to our commercial areas and protect tourists and everyday shoppers from unwarranted distress and unwelcome and unexpected suffering. 
 * Acknowledge the broader societal issue of crime linked to vehicle theft, which often leads to other illegal activities.
 
-2- Idea Origination: where did your idea come from ( a class, a job, a need)?
+**2- Idea Origination: where did your idea come from ( a class, a job, a need)?**
 * The idea of iBipNot originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. 
 * Our team’s interest in cars and concern for the community in which we live in, drives us even further to curb down on the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values, and reduced tourism and tax revenue.
 
-3- Purpose/Values/Mission: what is the purpose, values, and mission?
+**3- Purpose/Values/Mission: what is the purpose, values, and mission?**
 
 Mission Statement: What do we do? Why do we exist?
 
@@ -58,7 +58,7 @@ Example 2: To revolutionize the automotive security industry by innovating the n
 
 
 
-4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
+**4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?**
 
 1- What value(s) do(es) our company provide and how does it differentiate from other existing or new car alarm systems?** 
 
@@ -69,7 +69,8 @@ Company Ethics and Cultural Policy:
 3- How can we enhance our product and make the anti theft system available for other markets and industries? (continuous product support, updates, back-up plans, subscription model , etc..)
 
 
-OKRS: 
+**OKRS: **
+key Objectives: 
 
 1- Create a car theft prevention system in the form of a mobile app and a vehicle onboard application that is designed to protect vehicles from unauthorized access
 
