@@ -55,7 +55,7 @@ Example 2: To revolutionize the automotive security industry by innovating the n
 
 **4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?**
 
-1- What values do our company provide and how does it differentiate from other existing or new car alarm systems?** 
+1- What values do our company provide and how does it differentiate from other existing or new car alarm systems?
 
 
 2- How can we gain trust and maintain customer base loyalty as a startup company (privacy, honesty, reputation, social media marketing, etc..)
