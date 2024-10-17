@@ -43,7 +43,7 @@ Example 2: To revolutionize the automotive security industry by innovating the n
 3- How can we enhance our product and make the anti-theft system available for other markets and industries? (continuous product support, updates, backup plans, subscription model, etc..)
 
 
-# **Item 1- C: Strategy with Ethical Impacts AND Ethical Safeguards**#
+# **Item 1- C: Strategy with Ethical Impacts And Ethical Safeguards**
 
 key Objectives: 
 
