@@ -1,7 +1,7 @@
 # **Item 1-A Company Name:**
 iLock Technologies
 
-**Item 1-B Long-Term Vision Statement**
+# **Item 1-B Long-Term Vision Statement**
 
 1- **Goals: what are the goals?**
 
@@ -43,7 +43,7 @@ Example 2: To revolutionize the automotive security industry by innovating the n
 3- How can we enhance our product and make the anti-theft system available for other markets and industries? (continuous product support, updates, backup plans, subscription model, etc..)
 
 
-**OKRS: **
+# **Item 1- C: Strategy with Ethical Impacts AND Ethical Safeguards **
 
 key Objectives: 
 
