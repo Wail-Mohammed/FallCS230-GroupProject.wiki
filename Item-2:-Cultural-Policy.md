@@ -4,7 +4,7 @@ Give core values of the company answering questions: How do you want to be thoug
     
     1- Fairness, responsibility and accountability, trustworthiness, 
     
-    2- building confidence, being active in the community,  providing product support pre and post sale, integrity (putting effort even when no one is looking)
+    2- Building confidence, being active in the community,  providing product support pre and post sale, integrity (putting effort even when no one is looking)
     
     3- Building rapport with all stakeholders, transparency and a proactive spirit.
     
