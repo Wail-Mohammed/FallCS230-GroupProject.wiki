@@ -116,6 +116,8 @@ businesses that may otherwise benefit from the extra business of car window repa
 replacements.
 ## 3: Ethical Impacts and Issues.
 Expected Ethical Impact Risk Table
+
+Expected Ethical Impact Risk Table
 Stakeholder Financial Risk Privacy Risk ConflicDng Interest Risk
 Users Low High High
 Company Mid High High
@@ -124,6 +126,9 @@ Insurance Companies Low Mid Mid
 Law Enforcement Low Low Mid
 Local Community None Low Mid
 Window Glass Repairs Mid Low Mid
+
+
+
 ## Analysis of Ethical Impact Risk:
 **• Users/Customers:** The financial risks for car drivers are minimal besides the customers
 bearing the ini2al financial cost of the system and maintenance. Users, however, can
