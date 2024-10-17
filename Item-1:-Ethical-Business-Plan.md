@@ -312,4 +312,209 @@ Using Behavioral Profiling," IEEE Transac2ons on Informa2on Forensics and Securi
 14, no. 6, pp. 1350-1362, June 2019. DOI: 10.1109/TIFS.2019.2902365
 
 # 3- Boost market penetration and brand recognition while enhancing stakeholder involvement. 
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><head></head><head><style class="WebKit-mso-list-quirks-style">
+<!--
+/* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0in;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	mso-ansi-language:EN;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-size:11.0pt;
+	mso-ansi-font-size:11.0pt;
+	mso-bidi-font-size:11.0pt;
+	font-family:"Arial",sans-serif;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	mso-font-kerning:0pt;
+	mso-ligatures:none;
+	mso-ansi-language:EN;}
+.MsoPapDefault
+	{mso-style-type:export-only;
+	line-height:115%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-page-numbers:1;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:246692047;
+	mso-list-template-ids:1070472644;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:●;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:○;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:■;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:●;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:○;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:■;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:●;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:○;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:■;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1
+	{mso-list-id:902759592;
+	mso-list-template-ids:-982985220;}
+@list l1:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:●;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:○;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:■;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:●;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:○;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:■;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:●;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:○;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+@list l1:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:■;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	text-decoration:none;
+	text-underline:none;}
+
+-->
+</style></head><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">iLock is a start up that aims to prevent car theft. It combines anti-theft technologies with smart car control systems. Our solution decreases thefts, break-ins, and the stress and suffering they create by giving vehicle owners peace of mind and security for their cars. We enable customers to remotely control vehicle access by integrating cutting-edge computational technologies into vehicle control. This enables us to offer services such as remote locking, tracking, and immobilization in the event of suspicious activity.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">Owners of automobiles, insurance providers, law enforcement, municipal governments, and community members are among the stakeholders participating in this product. Improved security for vehicles benefits car owners, lowers insurance company costs from stolen claims, lowers crime rates for law enforcement, and lowers theft-related offenses for communities, all of which contribute to increased safety. Both locally on the car system (for instantaneous actions like locking or unlocking) and on secure cloud servers (for real-time tracking, data analytics, and historical data storage), computation and data storage take place.<b><o:p></o:p></b></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span lang="EN">Objective</span></b><span lang="EN">: Increase market penetration and brand recognition while engaging stakeholders in the battle against vehicle theft.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span lang="EN">Key Result</span></b><span lang="EN">: Achieve a 20% reduction in vehicle theft in communities where iLock is adopted by partnering with insurance companies and local governments to promote the product, while gathering and analyzing data on theft incidents for continuous improvement.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span lang="EN">Stakeholders:<o:p></o:p></span></b></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l1 level1 lfo2"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><b><span lang="EN">Vehicle Owners:</span></b><span lang="EN"><span class="Apple-converted-space"> </span>The core users of iLock, vehicle owners from various demographics (including middle- and upper-income folks), will profit immediately from reduced theft risk. Many owners reside in high-crime cities and suburbs. They want dependable and highly advanced strategies to protect their property.<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l1 level1 lfo2"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><b><span lang="EN">Insurance Companies:</span></b><span lang="EN"><span class="Apple-converted-space"> </span>These companies anticipate that fewer theft incidents will result in lower claim payouts, lowering their costs. They may also provide discounts to iLock users to encourage adoption.<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l1 level1 lfo2"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><b><span lang="EN">Law Enforcement:</span></b><span lang="EN"><span class="Apple-converted-space"> </span>Local police departments can use iLock data to help recover stolen vehicles and analyze crime patterns, allowing them to respond more effectively.<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l1 level1 lfo2"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><b><span lang="EN">Local Governments:</span></b><span lang="EN"><span class="Apple-converted-space"> </span>iLock will assist in reducing crime in cities, improving public safety, and promoting economic stability. This minimizes the workload for law enforcement, allowing for more efficient resource allocation.<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l1 level1 lfo2"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><b><span lang="EN">Community Members:</span></b><span lang="EN"><span class="Apple-converted-space"> </span>As more vehicles are equipped with iLock, entire communities benefit from reduced theft and criminal activity. This protects the environment, raises property values, and enhances community well-being.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">These stakeholders have a symbiotic connection. For example, insurance companies encourage vehicle owners to utilize the product, local governments promote its use to improve public safety, and law enforcement benefits from better data to reduce theft-related crime. When one group succeeds, others benefit.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span lang="EN"><o:p> </o:p></span></b></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span lang="EN">Ethical Impact:</span></b><span lang="EN">The primary ethical concern raised by this OKR is privacy. Because iLock gathers and stores information about vehicle location and usage, there is a danger of misuse by other parties or the corporation itself. For example, if sensitive data (such as the user's frequent locations) is leaked or accessed by untrustworthy individuals, vehicle owners may suffer privacy or security violations.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">A real-world example is the 2016 Uber data breach, in which hackers stole sensitive information about 57 million users, including personal information and location history. This incident emphasized the vulnerabilities associated with large-scale data storage, as well as the importance of strong security measures to protect user privacy.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">Furthermore, stakeholders such as local governments and insurance companies may have a conflict of interest if data gathered by iLock is used in ways that the user did not consent to (for example, data sharing with third-party services without express user clearance).<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span lang="EN">Expected Ethical Impact Risk Table:<o:p></o:p></span></b></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p>
+Stakeholder | Financial | Privacy | Conflicting Interest | Violation of Rights
+-- | -- | -- | -- | --
+Vehicle Owners | Low | High | Low | Mid
+Insurance Companies | None | mid | mid | low
+Law Enforcement | None | mid | mid | low
+Community Members | None | no | None | None
+
+<p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in 0in 0in 0.5in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><span lang="EN">Vehicle Owners: High privacy risk due to potential tracking of personal vehicle data, while financial risk remains low as they would likely experience savings through insurance discounts.<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><span lang="EN">Insurance Companies: Mid-level privacy and conflict-of-interest risks arise as they may push for more data than is ethically appropriate for adjusting policies.<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><span lang="EN">Law Enforcement: Low risk in most categories, but potential exists for data misuse if vehicle tracking becomes overly invasive.<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><span lang="EN">Local Governments: Could face mid-level risks of conflict of interest, as they may use iLock data for purposes outside of public safety (e.g., traffic monitoring).<o:p></o:p></span></p><p class="MsoNormal" style="margin-left:.5in;text-indent:-.25in;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="EN"><span style="mso-list:Ignore">●<span style="font:7.0pt &quot;Times New Roman&quot;">     <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><span lang="EN">Community Members: No direct ethical risks unless they are also vehicle owners.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">To mitigate the ethical risks associated with iLock, particularly privacy concerns, we propose the following safeguards:<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">1. Data Encryption: All gathered data, including vehicle location and usage information, must be encrypted both at rest and during transmission. To prevent illegal access, employ strong encryption methods like AES-256.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><span>  <span class="Apple-converted-space"> </span></span><o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">2. User Consent and Control: iLock will implement a transparent data privacy policy that guarantees users understand what data is being gathered and how it is utilized. Users will have the option to opt in or out of data sharing features. Furthermore, functionality such as location tracking will be deactivated by default unless specifically enabled by the user.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">3. Minimizing Data Collection: To further decrease risks, iLock will only collect the data required for theft prevention and recovery, rather than keeping detailed recordings of all user movements.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">4. Third-party Oversight: Working with independent privacy organizations to audit iLock’s data practices and ensure compliance with data protection best practices can help to develop consumer trust.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">For example, the General Data Protection Regulation (GDPR) establishes tight restrictions for how businesses can acquire and use data, such as demanding express user consent and allowing users to erase their information. Following comparable principles will improve iLock ethical reputation. .<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span lang="EN">5. References:<o:p></o:p></span></b></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">[1] Uber Technologies, Inc. (2016). Uber data breach affecting 57 million users. *Uber Legal Department*.<span class="Apple-converted-space"> </span><o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN">[2] General Data Protection Regulation (GDPR), European Union, 2018.<o:p></o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p><p class="MsoNormal" style="margin: 0in; line-height: 16.866667px; font-size: 11pt; font-family: Arial, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span lang="EN"><o:p> </o:p></span></p></html>
 
