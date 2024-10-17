@@ -15,7 +15,7 @@ Give an understanding of the desired company culture by answering: What do you l
     
     2- Fighting crime, (antidote of bipping), fighting the lack of justice and safety. ( creating a safer environment for residents and visitors alike)
     
-    3-  Bringing down the cost of car ownership both financially and **mentally.** 
+    3- Bringing down the cost of car ownership both financially and **mentally.** 
     
 # **C. Summary**
 
