@@ -12,7 +12,7 @@ Additionally, by making the user's vehicle a little bit more secure and bringing
 
 **2- Idea Origination: where did your idea come from ( a class, a job, a need)?**
 
-The idea of iLock originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. Our team’s interest in cars and concern for the community in which we live drives us even further to curb the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values and reduced tourism and tax revenue.
+The idea of iLock originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. Our team’s interest in cars and concern for the community in which we live drives us even further to curb the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values, and reduced tourism and tax revenue.
 
 **3- Purpose/Values/Mission: what is the purpose, values, and mission?**
 
