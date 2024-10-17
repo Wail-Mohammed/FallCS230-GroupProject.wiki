@@ -63,19 +63,20 @@ Community | none | high | mid
 
 
 <br class="Apple-interchange-newline">
-## Analysis of Ethical Impact Risk:
-▪
+**## Analysis of Ethical Impact Risk:**
+▪### 
 ### Customer: The financial risk for the customers is low as the vehicles that they purchase from the dealerships with have a slight increase in the sticker price of the car since they are equipped with the iLock security system. However, over time the security system may require maintenance and repairs which may lead to increased costs in the future. The privacy risk for the customer is high because they may feel they are always being monitored by the security system, which can result in the customer feeling a lack of privacy and them losing trust in the company. In terms of conflicting interest being low, dealerships may prioritize profits and increase sticker prices with vehicles using our security system and customers may prioritize affordability when purchasing a vehicle.
-▪
+▪### 
 ### Company: The financial risk for the company is high because this partnership would be a great opportunity to gain industry-wide support, but if issues arise during installation at the car plants and they are not installed properly, that will cause a recall of the security systems and increase the likelihood of customers losing trust in the company. When it comes to privacy risk being none, there are no privacy concerns in terms of securing a partnership with car manufacturers. The conflicting interest risk is low because both the company and car manufacturers share a common interest in making drivers safer. If the security system technology is a success that also makes their vehicles more desirable.
-▪
+▪### 
 ### Local Government: There is no financial connection between local government and iLock Technologies partnering with car manufacturers, thus the financial risk is none. However, in terms of privacy risk, it is mid because iLock Technologies must make sure that methods of operations used by the security system follow local government regulations regarding privacy laws. With the security system being released to the public, many people will be captured on the security system and depending on local privacy laws, the company may have to develop changes to the product so that it can be used nationwide.
-▪
+▪### 
 ### Car Manufacturers: For car manufacturers the financial risk is high because they are putting trust into new innovative technology to enhance their vehicles and if things don’t go as planned, recalls can end up causing them to lose a lot of money. In terms of privacy
 risks,
 they’re high because they’re putting all their potential customers who will have an iLock security system at risk of having their personal data breached by a hacker. Not only that, but lawsuits can come because of potential data breaches as well. For example, in [1] it is discussed how the biometrics security company called Suprema who collected user data for security purposes, which included fingerprints, facial photos, usernames, and passwords fell victim to having a massive data breach. Many of the customers of the companies that Suprema was hired to be protecting were harmed because of their unsecure system and were now at risk of identity theft. Conflicting interest risks are high for the car manufacturers because they may not be met with the shared expectation of prioritizing customer privacy by iLock Technologies. iLock Technologies may not share that same sentiment and monitor more than the customers are okay with. This can result in customers losing trust if those car manufacturers.
-▪
+▪### 
 ### Community: Talking about financial risks for the community, there are none because the iLock security system has no financial burdens on the community. However, privacy risks for the community are high because now that the iLock security system will be integrated into new vehicles, they will potentially have their biometrics scanned and recorded on video. Thinking about conflicting interest risks for the community, they are mid because the community might prefer that iLock Technologies considers the privacy of community members, but iLock Technologies might only care about the privacy of the vehicle owner or disregard prioritizing privacy all together.
+
 ## 4) Ethical Safeguards:
 One potential safeguard to the impact of potential privacy concerns of the iLock system being used in vehicles is that iLock Technologies can be fully transparent with their customers regarding when the system is recording and monitoring by sending a mobile app notification when someone enters the vehicle. The iLock security system would use AI monitoring with facial recognition to determine when someone has entered the vehicle and started recording. Another possible safeguard could be something like what is discussed in [2], which is to give users the ability to customize the security features so that only the required data for the requested features are collected. These settings would only be able to be changed by the owner of the vehicle. The vehicle owner will be identified using facial recognition and gait analysis.
 
