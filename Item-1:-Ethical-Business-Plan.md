@@ -1,5 +1,4 @@
-**Item 1-A Company Name:**
-	
+# **Item 1-A Company Name:**
 iLock Technologies
 
 **Item 1-B Long-Term Vision Statement**
